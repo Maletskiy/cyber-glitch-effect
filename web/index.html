@@ -5,6 +5,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>Cyber Glitch Effect</title>
 <link rel="stylesheet" href="./medeo.css" />
+<link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="./favicon-32.png" sizes="32x32" type="image/png" />
+<link rel="apple-touch-icon" href="./favicon-180.png" />
+<meta name="theme-color" content="#04050a" />
+<meta name="description" content="Cyber Glitch Effect — генератор кибер-глитча для фотографий: срезы, растяжки, рваные штрихи с дисперсией, прогрессивное размытие и глифы. Работает в браузере." />
+<link rel="canonical" href="https://maletskiy.github.io/cyber-glitch-effect/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Cyber Glitch Effect" />
+<meta property="og:title" content="Cyber Glitch Effect" />
+<meta property="og:description" content="Генератор кибер-глитча для фотографий: срезы, растяжки, рваные штрихи с дисперсией, прогрессивное размытие и глифы." />
+<meta property="og:url" content="https://maletskiy.github.io/cyber-glitch-effect/" />
+<meta property="og:image" content="https://maletskiy.github.io/cyber-glitch-effect/og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Cyber Glitch Effect — пример глитча на тёмном кадре" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Cyber Glitch Effect" />
+<meta name="twitter:description" content="Генератор кибер-глитча для фотографий в браузере." />
+<meta name="twitter:image" content="https://maletskiy.github.io/cyber-glitch-effect/og.jpg" />
 <style>
   :root {
     --bg: #04050a;
@@ -200,6 +219,8 @@
     clip-path: polygon(calc(var(--bevel) - 1px) 0, 100% 0, 100% calc(100% - var(--bevel) + 1px), calc(100% - var(--bevel) + 1px) 100%, 0 100%, 0 calc(var(--bevel) - 1px));
   }
 
+  .upload { display: grid; gap: 8px; }
+
   .drop {
     --bevel: 13px;
     --face: rgba(10, 14, 24, 0.92);
@@ -216,6 +237,14 @@
     color: var(--text);
   }
   .drop strong { display: block; color: var(--text); font-weight: 600; margin-bottom: 3px; letter-spacing: 0.01em; }
+
+  .sample {
+    --bevel: 8px;
+    --face: rgba(9, 12, 20, 0.85);
+    font-size: 11px;
+    padding: 9px 12px;
+    letter-spacing: 0.12em;
+  }
 
   .tints { display: flex; flex-wrap: wrap; gap: 9px; }
 
@@ -493,10 +522,13 @@
       <div class="rule"></div>
     </div>
 
-    <div class="drop cut" id="drop">
-      <strong>Перетащи фотографию</strong>
-      или нажми, чтобы выбрать файл
-      <input type="file" id="file" accept="image/*" hidden />
+    <div class="upload">
+      <div class="drop cut" id="drop">
+        <strong>Перетащи фотографию</strong>
+        или нажми, чтобы выбрать файл
+        <input type="file" id="file" accept="image/*" hidden />
+      </div>
+      <button class="btn cut sample" id="sample">Загрузить пример</button>
     </div>
 
     <div class="group">
@@ -1692,6 +1724,11 @@
   const drop = $("drop");
   drop.addEventListener("click", () => $("file").click());
   $("file").addEventListener("change", (e) => handleFile(e.target.files[0]));
+
+  $("sample").addEventListener("click", () => {
+    $("hint").textContent = "загружаю пример…";
+    loadImage("./sample.jpg");
+  });
 
   ["dragenter", "dragover"].forEach((ev) => {
     drop.addEventListener(ev, (e) => { e.preventDefault(); drop.classList.add("over"); });
