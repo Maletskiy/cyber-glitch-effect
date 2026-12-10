@@ -485,7 +485,12 @@
   .empty .big { font-size: 17px; color: var(--neon); text-transform: uppercase; letter-spacing: 0.18em; }
 
   .hint {
-    position: absolute; left: 30px; bottom: 18px;
+    position: absolute;
+    left: 50%;
+    bottom: 18px;
+    transform: translateX(-50%);
+    max-width: calc(100% - 60px);
+    text-align: center;
     font-size: 11px; color: var(--muted);
     font-family: var(--font-mono);
     letter-spacing: 0.12em;
@@ -528,7 +533,7 @@
         или нажми, чтобы выбрать файл
         <input type="file" id="file" accept="image/*" hidden />
       </div>
-      <button class="btn cut sample" id="sample">Загрузить пример</button>
+      <button class="btn cut sample" id="sample">Показать пример</button>
     </div>
 
     <div class="group">
