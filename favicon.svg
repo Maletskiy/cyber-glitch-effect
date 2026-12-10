@@ -1,7 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <polygon points="0,0 64,0 64,50 50,64 0,64" fill="#05070c"/>
-  <polygon points="1,1 63,1 63,49.6 49.6,63 1,63" fill="none" stroke="#22e3ff" stroke-opacity="0.35" stroke-width="1.5"/>
-  <rect x="10" y="17" width="34" height="7" fill="#22e3ff"/>
-  <rect x="17" y="28" width="37" height="7" fill="#ff2d95"/>
-  <rect x="10" y="39" width="24" height="7" fill="#eafcff"/>
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_1019_2796)">
+<rect width="100" height="100" fill="#06070D"/>
+<rect x="41" y="85" width="19" height="5" fill="#23E3FE" fill-opacity="0.3"/>
+<rect x="59" y="33" width="41" height="12" fill="#FF2D95"/>
+<rect x="10" y="19" width="41" height="2" fill="white" fill-opacity="0.2"/>
+<rect x="64" y="59" width="41" height="2" fill="white" fill-opacity="0.1"/>
+<rect x="22" y="95" width="35" height="2" fill="white" fill-opacity="0.3"/>
+<rect x="19" y="15" width="41" height="2" fill="white"/>
+<rect x="66" y="91" width="18" height="2" fill="white"/>
+<rect x="9" y="87" width="15" height="2" fill="white"/>
+<rect x="23" y="73" width="22" height="5" fill="#FF2D95" fill-opacity="0.5"/>
+<rect x="-4" y="7" width="22" height="5" fill="#FF2D95" fill-opacity="0.3"/>
+<rect x="17" y="45" width="22" height="3" fill="#FF2D95"/>
+<g filter="url(#filter0_f_1019_2796)">
+<rect x="64" y="82" width="36" height="9" fill="#FF2D95"/>
+</g>
+<rect x="37" y="47" width="39" height="6" fill="#23E3FE"/>
+<g filter="url(#filter1_f_1019_2796)">
+<rect y="26" width="48" height="11" fill="#23E3FE"/>
+</g>
+<rect x="57" y="66" width="13" height="5" fill="#23E3FE"/>
+<rect y="79" width="13" height="2" fill="#23E3FE"/>
+<rect x="34" y="32" width="17" height="4" fill="white"/>
+<g filter="url(#filter2_f_1019_2796)">
+<rect x="9" y="59" width="35" height="9" fill="white"/>
+</g>
+<g filter="url(#filter3_f_1019_2796)">
+<rect x="67" width="33" height="9" fill="white"/>
+</g>
+<rect x="78" y="27" width="33" height="2" fill="#23E3FE" fill-opacity="0.3"/>
+<rect x="72" y="23" width="18" height="2" fill="#23E3FE" fill-opacity="0.1"/>
+</g>
+<defs>
+<filter id="filter0_f_1019_2796" x="58" y="76" width="48" height="21" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="3" result="effect1_foregroundBlur_1019_2796"/>
+</filter>
+<filter id="filter1_f_1019_2796" x="-8" y="18" width="64" height="27" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="4" result="effect1_foregroundBlur_1019_2796"/>
+</filter>
+<filter id="filter2_f_1019_2796" x="3" y="53" width="47" height="21" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="3" result="effect1_foregroundBlur_1019_2796"/>
+</filter>
+<filter id="filter3_f_1019_2796" x="57" y="-10" width="53" height="29" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="5" result="effect1_foregroundBlur_1019_2796"/>
+</filter>
+<clipPath id="clip0_1019_2796">
+<rect width="100" height="100" fill="white"/>
+</clipPath>
+</defs>
 </svg>
